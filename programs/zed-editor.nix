@@ -159,6 +159,7 @@
 
     programs.zed-editor.extensions = [
       "assembly"
+      "astro"
       "catppuccin"
       "catppuccin-icons"
       "codebook"
@@ -192,6 +193,7 @@
             --prefix PATH : ${pkgs.lib.makeBinPath [ pkgs.clang ]}
         '';
       })
+      pkgs.astro-language-server
       # Python language server, based on pyright (alternative to ruff)
       pkgs.basedpyright
       pkgs.bash-language-server
