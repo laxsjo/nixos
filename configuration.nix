@@ -18,6 +18,7 @@ in
     ./system-modules/kde
     ./system-modules/keyboard
     ./system-modules/programs
+    ./system-modules/suspend.nix
   ];
 
   # Bootloader.
