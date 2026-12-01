@@ -16,3 +16,9 @@ Host kth
   PreferredAuthentications gssapi-with-mic
   GSSAPIAuthentication yes
   GSSAPIDelegateCredentials yes
+
+Host mud.djul.se
+    # Allow forwarding of SSH keys to dJul mud, so that git can be used in the
+    # server.
+    # TODO: This might not be necessary
+    ForwardAgent yes
